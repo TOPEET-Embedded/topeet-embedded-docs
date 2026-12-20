@@ -35,7 +35,7 @@ Detailed specifications for every board and module: https://www.topeet.com/colle
 
 For a machine-readable catalog (80 listings with silicon family, form factor and
 current list price), see our companion repository:
-https://github.com/guojianling123web/topeet-hardware-specs
+https://github.com/TOPEET-Embedded/topeet-hardware-specs
 
 ---
 
